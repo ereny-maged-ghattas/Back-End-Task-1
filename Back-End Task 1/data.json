@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "fname": "Ereny",
+    "lname": "Maged",
+    "age": 20,
+    "city": "Assiut"
+  },
+  {
+    "id": 2,
+    "fname": "Mona",
+    "lname": "Hassan",
+    "age": 20,
+    "city": "Giza"
+  },
+  {
+    "id": 3,
+    "fname": "Ahmed",
+    "lname": "Ali",
+    "age": 22,
+    "city": "Cairo"
+  },
+  {
+    "id": 4,
+    "fname": "Omar",
+    "lname": "Khaled",
+    "age": 25,
+    "city": "Alexandria"
+  },
+  {
+    "id": 5,
+    "fname": "Sara",
+    "lname": "Mostafa",
+    "age": 21,
+    "city": "Asyut"
+  },
+  {
+    "id": 6,
+    "fname": "Youssef",
+    "lname": "Mahmoud",
+    "age": 24,
+    "city": "Luxor"
+  },
+  {
+    "id": 7,
+    "fname": "Nour",
+    "lname": "Adel",
+    "age": 19,
+    "city": "Sohag"
+  },
+  {
+    "id": 8,
+    "fname": "Karim",
+    "lname": "Samir",
+    "age": 27,
+    "city": "Hurghada"
+  },
+  {
+    "id": 9,
+    "fname": "Salma",
+    "lname": "Tarek",
+    "age": 23,
+    "city": "Mansoura"
+  },
+  {
+    "id": 10,
+    "fname": "Hassan",
+    "lname": "Ibrahim",
+    "age": 26,
+    "city": "Ismailia"
+  }
+]
